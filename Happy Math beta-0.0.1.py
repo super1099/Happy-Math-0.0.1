@@ -1,6 +1,6 @@
 """Happy Math - a math quiz game made with pygame.
 
-Run it with:  python3 game.py
+Run it with:  python3 "Happy Math beta-0.0.1.py"
 """
 
 import pygame
